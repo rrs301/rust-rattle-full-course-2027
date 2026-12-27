@@ -1,0 +1,9 @@
+# Built files. Cargo makes them again.
+target/
+
+# Passwords and keys. Never upload these.
+.env
+.env.*
+!.env.example
+
+.DS_Store

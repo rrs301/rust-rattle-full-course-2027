@@ -1,0 +1,10 @@
+[package]
+name = "rust-bootcamp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Runs async code.
+tokio = { version = "1.43", features = ["full"] }
+# Makes web requests.
+reqwest = "0.12"
